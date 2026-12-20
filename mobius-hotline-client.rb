@@ -1,8 +1,8 @@
 class MobiusHotlineClient < Formula
   desc "CLI Hotline client"
   homepage "https://github.com/jhalter/mobius-hotline-client"
-  url "https://github.com/jhalter/mobius-hotline-client/archive/refs/tags/v0.4.1.tar.gz"
-  sha256 "3bf32c161fca60d6759cad8fefa0e46c72f63b007c41f8ed343563fb26667a3c"
+  url "https://github.com/jhalter/mobius-hotline-client/archive/refs/tags/v0.5.0.tar.gz"
+  sha256 "29f9b53896d0bfa5222f2ea7c2da5aa037cee62ff252418f543fcf27f6427af0"
   license "MIT"
 
   depends_on "go" => :build
