@@ -1,6 +1,6 @@
 # Homebrew Tap for Mobius Hotline client
 
-This repository is a Homebrew Tap for [mobius-hotline-client](https://github.com/jhalter/mobius).
+This repository is a Homebrew Tap for [mobius-hotline-client](https://github.com/jhalter/mobius-hotline-client).
 
 ## How do I install these formulae?
 
