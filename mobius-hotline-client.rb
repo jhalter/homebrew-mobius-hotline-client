@@ -1,8 +1,8 @@
 class MobiusHotlineClient < Formula
   desc "Cross-platform command-line Hotline client"
   homepage "https://github.com/jhalter/mobius-hotline-client"
-  url "https://github.com/jhalter/mobius-hotline-client/archive/refs/tags/v0.6.0.tar.gz"
-  sha256 "e0237ac8a4c404f6360097a829cc3c329702b156029a6e4180e4507a1b89b97a"
+  url "https://github.com/jhalter/mobius-hotline-client/archive/refs/tags/v0.7.0.tar.gz"
+  sha256 "fa70055fdec80a0ba74f0a6b0d2c6f7e0a5986b9e8983f2dd0c131ab8cf1fcee"
   license "MIT"
   head "https://github.com/jhalter/mobius-hotline-client.git", branch: "master"
 
